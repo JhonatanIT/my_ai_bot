@@ -1,5 +1,5 @@
 discord.py==2.7.1
 python-dotenv==1.2.4
-openai==3.61.0
+openai==3.62.2
 requests==2.34.2
 Flask==3.1.3
